@@ -1,10 +1,10 @@
 <?php
 declare(strict_types=1);
 
-namespace App\Controller;
+namespace Shop\Controller;
 
-use App\Core\View;
-use App\Model\PageRepository;
+use Shop\Core\View;
+use Shop\Repository\PageRepository;
 
 final class HomeController
 {

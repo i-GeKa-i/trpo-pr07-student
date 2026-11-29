@@ -1,22 +1,19 @@
 <?php
 declare(strict_types=1);
 
-namespace App\Model;
+namespace Shop\Repository;
 
 use JsonException;
 use RuntimeException;
 
-/** Читает dataset/pages.json: название магазина, описание, преимущества. */
 final class PageRepository
 {
-    /** @var array{store_name:string,tagline:string,benefits:list<string>}|null */
     private ?array $cache = null;
 
     public function __construct(private string $file)
     {
     }
 
-    /** @return array{store_name:string,tagline:string,benefits:list<string>} */
     public function all(): array
     {
         if ($this->cache !== null) {

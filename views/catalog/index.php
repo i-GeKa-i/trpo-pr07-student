@@ -1,4 +1,3 @@
-<?php /** @var \App\Core\View $this */ ?>
 <section class="panel">
     <h1>Каталог</h1>
     <?php if ($products === []): ?>

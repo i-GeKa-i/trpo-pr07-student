@@ -1,4 +1,3 @@
-<?php /** @var \App\Core\View $this */ ?>
 <!doctype html>
 <html lang="ru">
 <head>

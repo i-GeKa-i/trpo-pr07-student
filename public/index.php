@@ -2,17 +2,17 @@
 declare(strict_types=1);
 
 
-use App\Controller\CatalogController;
-use App\Controller\ErrorController;
-use App\Controller\HomeController;
-use App\Core\Router;
-use App\Core\RoutesCsv;
-use App\Core\View;
-use App\Model\PageRepository;
+use Shop\Controller\CatalogController;
+use Shop\Controller\ErrorController;
+use Shop\Controller\HomeController;
+use Shop\Router;
+use Shop\Core\RoutesCsv;
+use Shop\Core\View;
+use Shop\Repository\PageRepository;
 
 const ROOT = __DIR__ . '/..';
 
-require ROOT . '/src/autoload.php';
+require ROOT . '/bootstrap.php';
 
 $view = new View(ROOT . '/views');
 

@@ -2,11 +2,11 @@
 declare(strict_types=1);
 
 
-use App\Core\Router;
-use App\Core\RoutesCsv;
+use Shop\Router;
+use Shop\Core\RoutesCsv;
 
 const ROOT = __DIR__ . '/..';
-require ROOT . '/src/autoload.php';
+require ROOT . '/bootstrap.php';
 
 $calls = [];
 $fake = new class($calls) {
@@ -45,7 +45,7 @@ if ($routes === []) {
     echo "FAIL: routes.csv пуст\n";
 }
 foreach ($routes as $r) {
-    if (!method_exists('App\\Controller\\' . $r['controller'], $r['action'])) {
+    if (!method_exists('Shop\\Controller\\' . $r['controller'], $r['action'])) {
         $failed++;
         echo "FAIL: {$r['controller']}::{$r['action']}() не существует\n";
     }

@@ -1,10 +1,10 @@
 <?php
 declare(strict_types=1);
 
-namespace App\Controller;
+namespace Shop\Controller;
 
-use App\Core\View;
-use App\Model\Product;
+use Shop\Core\View;
+use Shop\Model\Product;
 
 final class CatalogController
 {
@@ -14,7 +14,6 @@ final class CatalogController
 
     public function index(): void
     {
-        /** @var list<array{id:int,title:string,price:int,in_stock:bool}> $rows */
         $rows = require ROOT . '/data/products.php';
         $products = array_map(
             fn (array $r): Product => new Product($r['id'], $r['title'], $r['price'], $r['in_stock']),

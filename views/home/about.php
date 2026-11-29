@@ -1,4 +1,3 @@
-<?php /** @var \App\Core\View $this */ ?>
 <section class="panel">
     <h1>О магазине «<?= $this->e($storeName) ?>»</h1>
     <?php if ($tagline !== ''): ?>

@@ -1,4 +1,3 @@
-<?php /** @var \App\Core\View $this */ ?>
 <section class="hero">
     <div>
         <span class="pill">PHP MVC</span>

@@ -1,9 +1,9 @@
 <?php
 declare(strict_types=1);
 
-namespace App\Controller;
+namespace Shop\Controller;
 
-use App\Core\View;
+use Shop\Core\View;
 
 final class ErrorController
 {

@@ -1,4 +1,3 @@
-<?php /** @var \App\Core\View $this */ ?>
 <section class="panel error-page">
     <p class="code">500</p>
     <h1>Что-то пошло не так</h1>
