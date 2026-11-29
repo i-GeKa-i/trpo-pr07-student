@@ -24,7 +24,7 @@ try {
         RoutesCsv::load(ROOT . '/dataset/routes.csv'),
         fn (string $name): object => match ($name) {
             'HomeController' => new HomeController($view, $pages),
-            'CatalogController' => new CatalogController($view),
+            'CatalogController' => new CatalogController($view, require ROOT . '/data/products.php'),
             'ErrorController' => new ErrorController($view),
             default => throw new RuntimeException("Неизвестный контроллер: $name"),
         },

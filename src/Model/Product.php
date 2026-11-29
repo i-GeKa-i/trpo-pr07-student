@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 namespace Shop\Model;
@@ -7,14 +8,13 @@ final class Product
 {
     public function __construct(
         public readonly int $id,
-        public readonly string $title,
+        public readonly string $name,
         public readonly int $price,
-        public readonly bool $inStock = true,
-    ) {
-    }
+        public readonly int $stock
+    ) {}
 
-    public function priceFormatted(): string
+    public function formattedPrice(): string
     {
-        return number_format($this->price, 0, ',', ' ') . ' ₽';
+        return number_format($this->price, 0, ',', "\u{00A0}") . "\u{00A0}₽";
     }
 }

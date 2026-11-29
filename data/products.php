@@ -1,8 +1,9 @@
 <?php
+
 declare(strict_types=1);
 
 return [
-    ['id' => 1, 'title' => 'Практикум по PHP', 'price' => 1490, 'in_stock' => true],
-    ['id' => 2, 'title' => 'Тетрадь А5, 48 листов', 'price' => 90, 'in_stock' => true],
-    ['id' => 3, 'title' => 'Набор маркеров', 'price' => 420, 'in_stock' => false],
+    ['id' => 1, 'name' => 'Продукт 1', 'price' => 570, 'stock' => 3],
+    ['id' => 4, 'name' => 'Продукт 4', 'price' => 930, 'stock' => 1],
+    ['id' => 11, 'name' => 'Продукт 11', 'price' => 1770, 'stock' => 0],
 ];

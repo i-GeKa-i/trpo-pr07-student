@@ -11,11 +11,11 @@
                 <?php foreach ($products as $product): ?>
                     <tr>
                         <td><?= $this->e($product->id) ?></td>
-                        <td><?= $this->e($product->title) ?></td>
-                        <td><?= $this->e($product->priceFormatted()) ?></td>
+                        <td><?= $this->e($product->name) ?></td>
+                        <td><?= $this->e($product->formattedPrice()) ?></td>
                         <td>
-                            <?php if ($product->inStock): ?>
-                                <span class="pill">в наличии</span>
+                            <?php if ($product->stock > 0): ?>
+                                <span class="pill"><?= $product->stock ?> шт. в наличии</span>
                             <?php else: ?>
                                 <span class="pill off">нет в наличии</span>
                             <?php endif; ?>

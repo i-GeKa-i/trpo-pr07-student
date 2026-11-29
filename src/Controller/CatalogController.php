@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 namespace Shop\Controller;
@@ -8,18 +9,18 @@ use Shop\Model\Product;
 
 final class CatalogController
 {
-    public function __construct(private View $view)
-    {
-    }
+    public function __construct(
+        private readonly View $view,
+        private readonly array $rows
+    ) {}
 
     public function index(): void
     {
-        $rows = require ROOT . '/data/products.php';
         $products = array_map(
-            fn (array $r): Product => new Product($r['id'], $r['title'], $r['price'], $r['in_stock']),
-            $rows,
+            static fn (array $row): Product => new Product($row['id'], $row['name'], $row['price'], $row['stock']),
+            $this->rows
         );
 
-        $this->view->render('catalog/index', ['title' => 'Каталог', 'products' => $products]);
+        $this->view->render('catalog/index', ['title' => 'Каталог товаров', 'products' => $products]);
     }
 }
