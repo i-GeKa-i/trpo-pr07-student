@@ -21,6 +21,6 @@ final class CatalogController
             $this->rows
         );
 
-        $this->view->render('catalog/index', ['title' => 'Каталог товаров', 'products' => $products]);
+        $this->view->render('catalog/index', ['title' => 'Каталог товаров', 'currentPage' => 'catalog', 'products' => $products]);
     }
 }

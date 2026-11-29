@@ -1,7 +1,7 @@
 <section class="panel">
     <h1>О магазине «<?= $this->e($storeName) ?>»</h1>
     <?php if ($tagline !== ''): ?>
-        <p class="muted"><?= $this->e($tagline) ?></p>
+        <p><?= $this->e($tagline) ?></p>
     <?php endif; ?>
     <h2>Как обрабатывается запрос</h2>
     <ol>

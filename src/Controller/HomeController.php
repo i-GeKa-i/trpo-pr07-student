@@ -17,6 +17,7 @@ final class HomeController
         $page = $this->pages->all();
         $this->view->render('home/index', [
             'title' => 'Главная',
+            'currentPage' => 'home',
             'tagline' => $page['tagline'],
             'benefits' => $page['benefits'],
         ]);
@@ -26,6 +27,7 @@ final class HomeController
     {
         $this->view->render('home/about', [
             'title' => 'О магазине',
+            'currentPage' => 'about',
             'tagline' => $this->pages->all()['tagline'],
         ]);
     }

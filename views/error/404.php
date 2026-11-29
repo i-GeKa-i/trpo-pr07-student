@@ -1,7 +1,5 @@
-<section class="panel error-page">
-    <p class="code">404</p>
+<section class="panel">
     <h1>Страница не найдена</h1>
-    <p class="muted">Такого адреса в магазине нет. Проверьте ссылку или вернитесь на главную.</p>
-    <a class="btn" href="/">На главную</a>
-    <a href="/catalog">Каталог</a>
+    <p>Проверьте адрес или откройте каталог.</p>
+    <a class="button" href="/catalog">Открыть каталог</a>
 </section>
