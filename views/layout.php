@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= $this->e($title ?? 'Магазин') ?> · Полка</title>
     <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/assets/shop-logo.svg" type="image/svg+xml">
 </head>
 <body>
     <header class="site-header">
